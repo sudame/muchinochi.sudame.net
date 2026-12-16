@@ -1,8 +1,8 @@
 [tools]
 node = "26"
 "npm:esbuild" = "0.28.2"
-"npm:html-validate" = "11.28.0"
-jactionlint = "2.7.1"
+"npm:html-validate" = "11.29.0"
+jactionlint = "2.7.2"
 shellcheck = "0.12.0"
 
 [tasks.test]

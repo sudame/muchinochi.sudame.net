@@ -11,7 +11,7 @@ https://muchinochi.sudame.net/
 
 ```sh
 mise run test    # build してから node --test。公開する dist/index.html の JS も動かす
-mise run lint    # html-validate、jactionlint、shellcheck
+mise run lint    # html-validate、arbitre、shellcheck
 mise run build   # JS を 1 本にまとめて HTML に埋め込み、dist/ に置く
 ```
 
